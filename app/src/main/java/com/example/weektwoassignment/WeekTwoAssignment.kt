@@ -30,6 +30,7 @@ class WeekTwoAssignment : AppCompatActivity() {
             if (email.isNotEmpty() && password.isNotEmpty()) {
 
 
+                //
                 Snackbar.make(binding.root, "Login Successful", Snackbar.LENGTH_SHORT).show()
             } else {
                 Snackbar.make(
