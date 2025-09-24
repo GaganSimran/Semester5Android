@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.WeekTwoAssignment" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">#1976D2</item>       <!-- i addBlue color -->
+        <item name="colorOnPrimary">#F00</item>     <!-- here is Whitetext  -->
+
+        <item name="colorSecondary">#FF9800</item>     <!-- i add Orange -->
+        <item name="colorOnSecondary">#000000</item>   <!-- here is black text -->
+
+        <item name="colorSurface">#F5F5F5</item>       <!-- here is background color-->
+        <item name="colorOnSurface">#7896</item>     <!--here is background text-->
+
+
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.WeekTwoAssignment" parent="Base.Theme.WeekTwoAssignment" />
+</resources>
