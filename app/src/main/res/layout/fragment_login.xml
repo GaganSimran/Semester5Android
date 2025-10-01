@@ -1,14 +1,15 @@
-<?xml version="1.0" encoding="utf-8"?>
 <androidx.constraintlayout.widget.ConstraintLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/loginLayout"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:padding="24dp"
     android:fitsSystemWindows="true"
-    tools:context=".WeekTwoAssignment">
+    tools:context=".LoginFragment">
 
-    <!-- here i add my logo at top -->
+    <!-- St. Clair College Logo at the very top -->
     <ImageView
         android:id="@+id/imgLogo"
         android:layout_width="160dp"
@@ -16,15 +17,13 @@
         android:scaleType="fitCenter"
 
         android:src="@drawable/logo"
-
         android:contentDescription="St. Clair College Logo"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         android:layout_marginTop="24dp" />
 
-    <!-- here is my Email input -->
-
+    <!-- Email Input (right below the logo) -->
     <com.google.android.material.textfield.TextInputLayout
         android:id="@+id/tilEmail"
         android:layout_width="0dp"
@@ -42,8 +41,7 @@
             android:inputType="textEmailAddress" />
     </com.google.android.material.textfield.TextInputLayout>
 
-    <!-- here is my my password input -->
-
+    <!-- Password Input -->
     <com.google.android.material.textfield.TextInputLayout
         android:id="@+id/tilPassword"
         android:layout_width="0dp"
@@ -62,19 +60,15 @@
             android:inputType="textPassword" />
     </com.google.android.material.textfield.TextInputLayout>
 
-    <!-- here i made my login button  -->
-
+    <!-- Login Button -->
     <com.google.android.material.button.MaterialButton
         android:id="@+id/btnLogin"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:text="Login here"
+        android:text="Login"
         android:layout_marginTop="24dp"
         app:layout_constraintTop_toBottomOf="@id/tilPassword"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent" />
 
-
-
 </androidx.constraintlayout.widget.ConstraintLayout>
-
