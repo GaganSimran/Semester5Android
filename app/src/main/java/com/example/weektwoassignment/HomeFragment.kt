@@ -40,6 +40,7 @@ class HomeFragment : Fragment() {
         }
 
 
+
         //here is Logout button
         binding.btnLogout.setOnClickListener {
             LogoutDialogFragment {
