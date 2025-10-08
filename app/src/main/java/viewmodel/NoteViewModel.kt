@@ -1,27 +1,17 @@
-package com.example.weektwoassignment.viewmodel
+package com.example.weektwoassignment
+
 
 import androidx.lifecycle.LiveData
 import androidx.lifecycle.MutableLiveData
 import androidx.lifecycle.ViewModel
-import com.example.weektwoassignment.model.Note
 
 class NoteViewModel : ViewModel() {
 
-    private val _allNotes = MutableLiveData<List<Note>>(emptyList())
-    val allNotes: LiveData<List<Note>> = _allNotes
+    private val _username = MutableLiveData<String>()
+    val username: LiveData<String>
+        get() = _username
 
-    fun insert(note: Note) {
-        val updatedList = _allNotes.value?.toMutableList() ?: mutableListOf()
-        updatedList.add(note)
-        _allNotes.value = updatedList
-
-        fun delete(note: Note) {
-            val updatedList = _allNotes.value?.toMutableList() ?: mutableListOf()
-            updatedList.remove(note)
-            _allNotes.value = updatedList
-        }
-
-        fun clearNotes() {
-            _allNotes.value = emptyList()
-        }
-    }}
+    fun setUsername(name: String) {
+        _username.value = name
+    }
+}

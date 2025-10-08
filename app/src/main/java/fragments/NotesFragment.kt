@@ -7,6 +7,7 @@ import android.view.ViewGroup
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.viewModels
 import androidx.recyclerview.widget.LinearLayoutManager
+import com.example.weektwoassignment.NoteViewModel
 import com.example.weektwoassignment.databinding.FragmentNotesBinding
 import com.example.weektwoassignment.model.Note
 import com.example.weektwoassignment.ui.NoteAdapter

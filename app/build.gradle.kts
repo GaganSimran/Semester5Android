@@ -1,4 +1,4 @@
-
+import org.gradle.kotlin.dsl.implementation
 
 plugins {
     alias(libs.plugins.android.application)
@@ -58,7 +58,7 @@ dependencies {
     implementation(libs.kotlinx.coroutines.android)
 
     //Room annotation processor required for _Impl class
-    kapt("androidx.room:room-compiler:2.6.0")
+    kapt(libs.androidx.room.compiler.v260)
 
     //Kotlin coroutines
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.7.3")

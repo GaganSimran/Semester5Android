@@ -8,17 +8,18 @@ import android.view.ViewGroup
 import androidx.fragment.app.Fragment
 import androidx.lifecycle.ViewModelProvider
 import androidx.navigation.fragment.findNavController
+import com.example.weektwoassignment.NoteViewModel
 import com.example.weektwoassignment.R
 import com.example.weektwoassignment.databinding.FragmentLoginBinding
+
 import com.google.android.material.snackbar.Snackbar
-import viewmodel.AppViewModel
 
 class LoginFragment : Fragment() {
 
     private var _binding: FragmentLoginBinding? = null
     private val binding get() = _binding!!
 
-    private lateinit var viewModel: AppViewModel
+    private lateinit var viewModel: NoteViewModel
 
     override fun onCreateView(
         inflater: LayoutInflater, container: ViewGroup?,
@@ -29,7 +30,7 @@ class LoginFragment : Fragment() {
     }
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
-        viewModel = ViewModelProvider(requireActivity()).get(AppViewModel::class.java)
+        viewModel = ViewModelProvider(requireActivity()).get(NoteViewModel::class.java)
 
         binding.btnLogin.setOnClickListener {
             val email = binding.etEmail.text.toString().trim()

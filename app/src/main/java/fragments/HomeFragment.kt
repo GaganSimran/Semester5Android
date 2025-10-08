@@ -8,10 +8,12 @@ import android.view.ViewGroup
 import androidx.fragment.app.Fragment
 import androidx.lifecycle.ViewModelProvider
 import androidx.navigation.fragment.findNavController
+import com.example.weektwoassignment.NoteViewModel
 import fragments.LogoutDialogFragment
 import com.example.weektwoassignment.R
 import com.example.weektwoassignment.databinding.FragmentHomeBinding
-import viewmodel.AppViewModel
+
+
 import viewmodel.SettingsActivity
 
 class HomeFragment : Fragment() {
@@ -21,7 +23,7 @@ class HomeFragment : Fragment() {
     private val binding
         get() = _binding!!
 
-    private lateinit var viewModel: AppViewModel
+    private lateinit var viewModel: NoteViewModel
 
     override fun onCreateView(
         inflater: LayoutInflater, container: ViewGroup?,
@@ -36,7 +38,7 @@ class HomeFragment : Fragment() {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
 
         //Initialize ViewModel
-        viewModel = ViewModelProvider(requireActivity()).get(AppViewModel::class.java)
+        viewModel = ViewModelProvider(requireActivity()).get(NoteViewModel::class.java)
 
         //here observe username and update welcome message
 
