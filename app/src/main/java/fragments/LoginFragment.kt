@@ -1,4 +1,4 @@
-package com.example.weektwoassignment
+package fragments
 
 import android.os.Bundle
 import android.util.Patterns
@@ -8,8 +8,10 @@ import android.view.ViewGroup
 import androidx.fragment.app.Fragment
 import androidx.lifecycle.ViewModelProvider
 import androidx.navigation.fragment.findNavController
+import com.example.weektwoassignment.R
 import com.example.weektwoassignment.databinding.FragmentLoginBinding
 import com.google.android.material.snackbar.Snackbar
+import viewmodel.AppViewModel
 
 class LoginFragment : Fragment() {
 

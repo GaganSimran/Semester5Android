@@ -1,4 +1,4 @@
-package com.example.weektwoassignment
+package fragments
 
 import android.app.Dialog
 import android.os.Bundle

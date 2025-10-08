@@ -1,11 +1,8 @@
-package com.example.weektwoassignment
+package viewmodel
 
 import android.os.Bundle
-
 import androidx.appcompat.app.AppCompatActivity
-
 import com.example.weektwoassignment.databinding.ActivityMainBinding
-
 
 class MainActivity : AppCompatActivity() {
 

@@ -1,4 +1,4 @@
-package com.example.weektwoassignment
+package fragments
 
 import android.content.Intent
 import android.os.Bundle
@@ -8,7 +8,12 @@ import android.view.ViewGroup
 import androidx.fragment.app.Fragment
 import androidx.lifecycle.ViewModelProvider
 import androidx.navigation.fragment.findNavController
+import fragments.LogoutDialogFragment
+import com.example.weektwoassignment.R
 import com.example.weektwoassignment.databinding.FragmentHomeBinding
+import viewmodel.AppViewModel
+import viewmodel.SettingsActivity
+
 class HomeFragment : Fragment() {
 
     private var _binding: FragmentHomeBinding? = null
@@ -62,8 +67,3 @@ class HomeFragment : Fragment() {
         _binding = null
     }
 }
-
-
-
-
-
