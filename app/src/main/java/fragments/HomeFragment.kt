@@ -42,9 +42,9 @@ class HomeFragment : Fragment() {
 
         //here observe username and update welcome message
 
-        viewModel.username.observe(viewLifecycleOwner) { name ->
-            binding.textWelcome.text = "Welcometo the assignment4, $name"
-        }
+      viewModel.username.observe(viewLifecycleOwner) { name ->
+          binding.textWelcome.text = "Welcometo the assignment4, $name"
+      }
 
 
 

@@ -11,7 +11,7 @@ import com.example.weektwoassignment.NoteViewModel
 import com.example.weektwoassignment.databinding.FragmentNotesBinding
 import com.example.weektwoassignment.model.Note
 import com.example.weektwoassignment.ui.NoteAdapter
-import com.example.weektwoassignment.viewmodel.NoteViewModel
+
 
 class NotesFragment : Fragment() {
 
@@ -59,3 +59,5 @@ class NotesFragment : Fragment() {
         _binding = null
     }
 }
+
+
