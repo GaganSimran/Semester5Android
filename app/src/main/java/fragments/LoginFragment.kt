@@ -44,6 +44,7 @@ class LoginFragment : Fragment() {
                     binding.tilEmail.error = "Invalid email format"
                 }
                 else -> {
+
                     binding.tilEmail.error = null
                     val name = email.substringBefore("@").replaceFirstChar { it.uppercaseChar() }
                     viewModel.setUsername(name)
